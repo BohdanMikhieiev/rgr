@@ -1,0 +1,16 @@
+Flask==0.12.2
+Flask-SQLAlchemy==2.2
+SQLAlchemy==1.1.11
+Werkzeug==0.14.1
+Jinja2==2.9.6
+itsdangerous==0.24
+MarkupSafe==1.0
+click==6.7
+PyJWT==1.5.2
+Faker==0.7.17
+python-dateutil==2.6.0
+six==1.10.0
+python-docx==0.8.5
+lxml==4.2.1
+PyYAML==3.12
+tornado==4.5.1
