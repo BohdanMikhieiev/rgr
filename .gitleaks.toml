@@ -1,0 +1,7 @@
+title = "we45 RGR custom rules"
+[[rules]]
+id = "flask-jwt-hardcoded-secret"
+description = "Hardcoded Flask/JWT signing secret"
+regex = '''(?i)(secret_key_hmac(_2)?|secret_key)\s*=\s*['"][^'"]{3,}['"]'''
+[rules.allowlist]
+regexes = ['''os\.environ''']
