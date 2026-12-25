@@ -1,0 +1,275 @@
+==== BUILD (docker compose build) ==== 
+ Image we45-rgr-vuln Building 
+ Image we45-rgr-fixed Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.07kB 0.0s done
+#1 DONE 0.0s
+
+#2 [vuln internal] load build definition from Dockerfile
+#2 transferring dockerfile: 351B 0.0s done
+#2 DONE 0.0s
+
+#3 [fixed internal] load metadata for docker.io/library/python:2.7.18-slim
+#3 DONE 0.9s
+
+#4 [fixed internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [vuln 1/4] FROM docker.io/library/python:2.7.18-slim@sha256:6c1ffdff499e29ea663e6e67c9b6b9a3b401d554d2c9f061f9a45344e3992363
+#5 resolve docker.io/library/python:2.7.18-slim@sha256:6c1ffdff499e29ea663e6e67c9b6b9a3b401d554d2c9f061f9a45344e3992363 0.0s done
+#5 DONE 0.0s
+
+#6 [fixed internal] load build context
+#6 transferring context: 13.73kB done
+#6 DONE 0.0s
+
+#6 [vuln internal] load build context
+#6 DONE 0.0s
+
+#7 [vuln 2/4] WORKDIR /apps
+#7 CACHED
+
+#8 [vuln 3/4] COPY app/ /apps/
+#8 DONE 0.1s
+
+#9 [vuln 4/4] RUN pip install --no-cache-dir -U "pip<21" "setuptools<45" &&     pip install --no-cache-dir -r /apps/requirements-run.txt
+#9 1.871 DEPRECATION: Python 2.7 reached the end of its life on January 1st, 2020. Please upgrade your Python as Python 2.7 is no longer maintained. A future version of pip will drop support for Python 2.7. More details about Python 2 support in pip, can be found at https://pip.pypa.io/en/latest/development/release-process/#python-2-support
+#9 2.389 Collecting pip<21
+#9 2.527   Downloading pip-20.3.4-py2.py3-none-any.whl (1.5 MB)
+#9 4.462 Collecting setuptools<45
+#9 4.495   Downloading setuptools-44.1.1-py2.py3-none-any.whl (583 kB)
+#9 4.611 Installing collected packages: pip, setuptools
+#9 4.611   Attempting uninstall: pip
+#9 4.612     Found existing installation: pip 20.0.2
+#9 4.665     Uninstalling pip-20.0.2:
+#9 4.861       Successfully uninstalled pip-20.0.2
+#9 5.753   Attempting uninstall: setuptools
+#9 5.754     Found existing installation: setuptools 44.1.0
+#9 5.769     Uninstalling setuptools-44.1.0:
+#9 5.858       Successfully uninstalled setuptools-44.1.0
+#9 6.115 Successfully installed pip-20.3.4 setuptools-44.1.1
+#9 6.651 DEPRECATION: Python 2.7 reached the end of its life on January 1st, 2020. Please upgrade your Python as Python 2.7 is no longer maintained. pip 21.0 will drop support for Python 2.7 in January 2021. More details about Python 2 support in pip can be found at https://pip.pypa.io/en/latest/development/release-process/#python-2-support pip 21.0 will remove support for this functionality.
+#9 6.850 Collecting Flask==0.12.2
+#9 6.945   Downloading Flask-0.12.2-py2.py3-none-any.whl (83 kB)
+#9 7.049 Collecting Flask-SQLAlchemy==2.2
+#9 7.076   Downloading Flask_SQLAlchemy-2.2-py2.py3-none-any.whl (14 kB)
+#9 ...
+
+#10 [fixed 4/4] RUN pip install --no-cache-dir -U "pip<21" "setuptools<45" &&     pip install --no-cache-dir -r /apps/requirements-run.txt
+#10 1.871 DEPRECATION: Python 2.7 reached the end of its life on January 1st, 2020. Please upgrade your Python as Python 2.7 is no longer maintained. A future version of pip will drop support for Python 2.7. More details about Python 2 support in pip, can be found at https://pip.pypa.io/en/latest/development/release-process/#python-2-support
+#10 2.406 Collecting pip<21
+#10 2.521   Downloading pip-20.3.4-py2.py3-none-any.whl (1.5 MB)
+#10 4.460 Collecting setuptools<45
+#10 4.499   Downloading setuptools-44.1.1-py2.py3-none-any.whl (583 kB)
+#10 4.611 Installing collected packages: pip, setuptools
+#10 4.611   Attempting uninstall: pip
+#10 4.611     Found existing installation: pip 20.0.2
+#10 4.666     Uninstalling pip-20.0.2:
+#10 4.858       Successfully uninstalled pip-20.0.2
+#10 5.748   Attempting uninstall: setuptools
+#10 5.750     Found existing installation: setuptools 44.1.0
+#10 5.769     Uninstalling setuptools-44.1.0:
+#10 5.857       Successfully uninstalled setuptools-44.1.0
+#10 6.117 Successfully installed pip-20.3.4 setuptools-44.1.1
+#10 6.650 DEPRECATION: Python 2.7 reached the end of its life on January 1st, 2020. Please upgrade your Python as Python 2.7 is no longer maintained. pip 21.0 will drop support for Python 2.7 in January 2021. More details about Python 2 support in pip can be found at https://pip.pypa.io/en/latest/development/release-process/#python-2-support pip 21.0 will remove support for this functionality.
+#10 6.849 Collecting Flask==0.12.2
+#10 6.939   Downloading Flask-0.12.2-py2.py3-none-any.whl (83 kB)
+#10 7.037 Collecting Flask-SQLAlchemy==2.2
+#10 7.064   Downloading Flask_SQLAlchemy-2.2-py2.py3-none-any.whl (14 kB)
+#10 10.06 Collecting SQLAlchemy==1.1.11
+#10 10.09   Downloading SQLAlchemy-1.1.11.tar.gz (5.2 MB)
+#10 ...
+
+#9 [vuln 4/4] RUN pip install --no-cache-dir -U "pip<21" "setuptools<45" &&     pip install --no-cache-dir -r /apps/requirements-run.txt
+#9 10.19 Collecting SQLAlchemy==1.1.11
+#9 10.23   Downloading SQLAlchemy-1.1.11.tar.gz (5.2 MB)
+#9 11.76 Collecting Werkzeug==0.14.1
+#9 11.80   Downloading Werkzeug-0.14.1-py2.py3-none-any.whl (322 kB)
+#9 11.90 Collecting Jinja2==2.9.6
+#9 11.93   Downloading Jinja2-2.9.6-py2.py3-none-any.whl (340 kB)
+#9 12.00 Collecting itsdangerous==0.24
+#9 12.03   Downloading itsdangerous-0.24.tar.gz (46 kB)
+#9 12.68 Collecting MarkupSafe==1.0
+#9 12.71   Downloading MarkupSafe-1.0.tar.gz (14 kB)
+#9 12.98 Collecting click==6.7
+#9 13.01   Downloading click-6.7-py2.py3-none-any.whl (71 kB)
+#9 13.10 Collecting PyJWT==1.5.2
+#9 13.13   Downloading PyJWT-1.5.2-py2.py3-none-any.whl (17 kB)
+#9 13.61 Collecting Faker==0.7.17
+#9 13.64   Downloading Faker-0.7.17-py2.py3-none-any.whl (606 kB)
+#9 13.77 Collecting python-dateutil==2.6.0
+#9 13.80   Downloading python_dateutil-2.6.0-py2.py3-none-any.whl (194 kB)
+#9 13.88 Collecting six==1.10.0
+#9 13.95   Downloading six-1.10.0-py2.py3-none-any.whl (10 kB)
+#9 14.03 Collecting python-docx==0.8.5
+#9 14.08   Downloading python-docx-0.8.5.tar.gz (5.2 MB)
+#9 16.91 Collecting lxml==4.2.1
+#9 16.95   Downloading lxml-4.2.1-cp27-cp27mu-manylinux1_x86_64.whl (5.6 MB)
+#9 17.57 Collecting PyYAML==3.12
+#9 17.60   Downloading PyYAML-3.12.tar.gz (253 kB)
+#9 18.35 Collecting tornado==4.5.1
+#9 18.40   Downloading tornado-4.5.1.tar.gz (483 kB)
+#9 18.75 Collecting ipaddress; python_version == "2.7"
+#9 18.78   Downloading ipaddress-1.0.23-py2.py3-none-any.whl (18 kB)
+#9 18.86 Collecting singledispatch
+#9 18.88   Downloading singledispatch-3.7.0-py2.py3-none-any.whl (9.2 kB)
+#9 19.04 Collecting certifi
+#9 19.07   Downloading certifi-2021.10.8-py2.py3-none-any.whl (149 kB)
+#9 19.12 Collecting backports_abc>=0.4
+#9 19.15   Downloading backports_abc-0.5-py2.py3-none-any.whl (5.2 kB)
+#9 19.15 Building wheels for collected packages: SQLAlchemy, itsdangerous, MarkupSafe, python-docx, PyYAML, tornado
+#9 19.15   Building wheel for SQLAlchemy (setup.py): started
+#9 ...
+
+#10 [fixed 4/4] RUN pip install --no-cache-dir -U "pip<21" "setuptools<45" &&     pip install --no-cache-dir -r /apps/requirements-run.txt
+#10 11.47 Collecting Werkzeug==0.14.1
+#10 11.50   Downloading Werkzeug-0.14.1-py2.py3-none-any.whl (322 kB)
+#10 11.60 Collecting Jinja2==2.9.6
+#10 11.63   Downloading Jinja2-2.9.6-py2.py3-none-any.whl (340 kB)
+#10 11.71 Collecting itsdangerous==0.24
+#10 11.74   Downloading itsdangerous-0.24.tar.gz (46 kB)
+#10 12.38 Collecting MarkupSafe==1.0
+#10 12.41   Downloading MarkupSafe-1.0.tar.gz (14 kB)
+#10 12.77 Collecting click==6.7
+#10 12.80   Downloading click-6.7-py2.py3-none-any.whl (71 kB)
+#10 12.98 Collecting PyJWT==1.5.2
+#10 13.01   Downloading PyJWT-1.5.2-py2.py3-none-any.whl (17 kB)
+#10 13.49 Collecting Faker==0.7.17
+#10 13.54   Downloading Faker-0.7.17-py2.py3-none-any.whl (606 kB)
+#10 13.66 Collecting python-dateutil==2.6.0
+#10 13.69   Downloading python_dateutil-2.6.0-py2.py3-none-any.whl (194 kB)
+#10 13.77 Collecting six==1.10.0
+#10 13.80   Downloading six-1.10.0-py2.py3-none-any.whl (10 kB)
+#10 13.85 Collecting python-docx==0.8.5
+#10 13.88   Downloading python-docx-0.8.5.tar.gz (5.2 MB)
+#10 16.76 Collecting lxml==4.2.1
+#10 16.80   Downloading lxml-4.2.1-cp27-cp27mu-manylinux1_x86_64.whl (5.6 MB)
+#10 17.40 Collecting PyYAML==3.12
+#10 17.44   Downloading PyYAML-3.12.tar.gz (253 kB)
+#10 18.18 Collecting tornado==4.5.1
+#10 18.23   Downloading tornado-4.5.1.tar.gz (483 kB)
+#10 18.60 Collecting ipaddress; python_version == "2.7"
+#10 18.62   Downloading ipaddress-1.0.23-py2.py3-none-any.whl (18 kB)
+#10 18.68 Collecting singledispatch
+#10 18.71   Downloading singledispatch-3.7.0-py2.py3-none-any.whl (9.2 kB)
+#10 18.88 Collecting certifi
+#10 18.91   Downloading certifi-2021.10.8-py2.py3-none-any.whl (149 kB)
+#10 18.97 Collecting backports_abc>=0.4
+#10 19.00   Downloading backports_abc-0.5-py2.py3-none-any.whl (5.2 kB)
+#10 19.00 Building wheels for collected packages: SQLAlchemy, itsdangerous, MarkupSafe, python-docx, PyYAML, tornado
+#10 19.00   Building wheel for SQLAlchemy (setup.py): started
+#10 19.65   Building wheel for SQLAlchemy (setup.py): finished with status 'done'
+#10 19.66   Created wheel for SQLAlchemy: filename=SQLAlchemy-1.1.11-cp27-cp27mu-linux_x86_64.whl size=1043471 sha256=7073b25f3dcc24037495a11de5ac11215dbd2e188b1eeeeca7cb79986d99dd33
+#10 19.66   Stored in directory: /tmp/pip-ephem-wheel-cache-aIa2Xs/wheels/63/b1/2c/073b954a1027b7928855f588537f90806c1a6da464ae14ec6a
+#10 19.66   Building wheel for itsdangerous (setup.py): started
+#10 ...
+
+#9 [vuln 4/4] RUN pip install --no-cache-dir -U "pip<21" "setuptools<45" &&     pip install --no-cache-dir -r /apps/requirements-run.txt
+#9 19.81   Building wheel for SQLAlchemy (setup.py): finished with status 'done'
+#9 19.81   Created wheel for SQLAlchemy: filename=SQLAlchemy-1.1.11-cp27-cp27mu-linux_x86_64.whl size=1043471 sha256=5e7536c240fb0d7d7e15e74d0663d2119ec503d10e93b5107ba07994bc5f052d
+#9 19.81   Stored in directory: /tmp/pip-ephem-wheel-cache-LhhYaV/wheels/63/b1/2c/073b954a1027b7928855f588537f90806c1a6da464ae14ec6a
+#9 19.82   Building wheel for itsdangerous (setup.py): started
+#9 20.01   Building wheel for itsdangerous (setup.py): finished with status 'done'
+#9 20.01   Created wheel for itsdangerous: filename=itsdangerous-0.24-py2-none-any.whl size=10621 sha256=7baa71bb0e5e1934da57835d9649fe1df64ed265323759ef77c2eac39f4a62ac
+#9 20.01   Stored in directory: /tmp/pip-ephem-wheel-cache-LhhYaV/wheels/a1/51/f9/d3a5c89c941efb961e535b45c6d2cd2402c68972061f7d5847
+#9 20.01   Building wheel for MarkupSafe (setup.py): started
+#9 20.20   Building wheel for MarkupSafe (setup.py): finished with status 'done'
+#9 20.20   Created wheel for MarkupSafe: filename=MarkupSafe-1.0-py2-none-any.whl size=12399 sha256=66468cceef3328cc24784ed25e6523e0524994a5f974ee5346d2655fbe9dcb31
+#9 20.20   Stored in directory: /tmp/pip-ephem-wheel-cache-LhhYaV/wheels/76/15/57/811ea135285057c7b50def09e7a35222f174964c573baa7348
+#9 20.20   Building wheel for python-docx (setup.py): started
+#9 20.48   Building wheel for python-docx (setup.py): finished with status 'done'
+#9 20.48   Created wheel for python-docx: filename=python_docx-0.8.5-py2-none-any.whl size=233236 sha256=e5a9e43a0b8d31552aede328d356e2c9abe64ed820f04f6f502fb66399322845
+#9 20.48   Stored in directory: /tmp/pip-ephem-wheel-cache-LhhYaV/wheels/12/3d/65/d8f38968b38c7fb6b5968c9280e2f034d44e6460783efb7777
+#9 20.48   Building wheel for PyYAML (setup.py): started
+#9 20.68   Building wheel for PyYAML (setup.py): finished with status 'done'
+#9 20.68   Created wheel for PyYAML: filename=PyYAML-3.12-cp27-cp27mu-linux_x86_64.whl size=43780 sha256=4d98190747dcf59147f826efcb5503e636327597b480bd85dea4dedc72b3b746
+#9 20.68   Stored in directory: /tmp/pip-ephem-wheel-cache-LhhYaV/wheels/b2/35/55/b4e9912486ca285daabe3f425eb30b115b96831fcfa2aeca7a
+#9 20.68   Building wheel for tornado (setup.py): started
+#9 20.99   Building wheel for tornado (setup.py): finished with status 'done'
+#9 20.99   Created wheel for tornado: filename=tornado-4.5.1-cp27-cp27mu-linux_x86_64.whl size=420058 sha256=9d07e94c26c4a8d6cc6218bfa21c9a5d193a3f5df453e559f32584c95b5b8860
+#9 20.99   Stored in directory: /tmp/pip-ephem-wheel-cache-LhhYaV/wheels/06/a5/d1/b3ca7ae5cd0005f2d298e0b7d2a3879bf5fe711f7ce408c5dc
+#9 20.99 Successfully built SQLAlchemy itsdangerous MarkupSafe python-docx PyYAML tornado
+#9 21.07 Installing collected packages: Werkzeug, click, itsdangerous, MarkupSafe, Jinja2, Flask, SQLAlchemy, Flask-SQLAlchemy, PyJWT, ipaddress, six, python-dateutil, Faker, lxml, python-docx, PyYAML, singledispatch, certifi, backports-abc, tornado
+#9 23.32 Successfully installed Faker-0.7.17 Flask-0.12.2 Flask-SQLAlchemy-2.2 Jinja2-2.9.6 MarkupSafe-1.0 PyJWT-1.5.2 PyYAML-3.12 SQLAlchemy-1.1.11 Werkzeug-0.14.1 backports-abc-0.5 certifi-2021.10.8 click-6.7 ipaddress-1.0.23 itsdangerous-0.24 lxml-4.2.1 python-dateutil-2.6.0 python-docx-0.8.5 singledispatch-3.7.0 six-1.10.0 tornado-4.5.1
+#9 ...
+
+#10 [fixed 4/4] RUN pip install --no-cache-dir -U "pip<21" "setuptools<45" &&     pip install --no-cache-dir -r /apps/requirements-run.txt
+#10 19.84   Building wheel for itsdangerous (setup.py): finished with status 'done'
+#10 19.84   Created wheel for itsdangerous: filename=itsdangerous-0.24-py2-none-any.whl size=10621 sha256=7baa71bb0e5e1934da57835d9649fe1df64ed265323759ef77c2eac39f4a62ac
+#10 19.84   Stored in directory: /tmp/pip-ephem-wheel-cache-aIa2Xs/wheels/a1/51/f9/d3a5c89c941efb961e535b45c6d2cd2402c68972061f7d5847
+#10 19.85   Building wheel for MarkupSafe (setup.py): started
+#10 20.04   Building wheel for MarkupSafe (setup.py): finished with status 'done'
+#10 20.04   Created wheel for MarkupSafe: filename=MarkupSafe-1.0-py2-none-any.whl size=12399 sha256=66468cceef3328cc24784ed25e6523e0524994a5f974ee5346d2655fbe9dcb31
+#10 20.04   Stored in directory: /tmp/pip-ephem-wheel-cache-aIa2Xs/wheels/76/15/57/811ea135285057c7b50def09e7a35222f174964c573baa7348
+#10 20.04   Building wheel for python-docx (setup.py): started
+#10 20.32   Building wheel for python-docx (setup.py): finished with status 'done'
+#10 20.32   Created wheel for python-docx: filename=python_docx-0.8.5-py2-none-any.whl size=233236 sha256=e5a9e43a0b8d31552aede328d356e2c9abe64ed820f04f6f502fb66399322845
+#10 20.32   Stored in directory: /tmp/pip-ephem-wheel-cache-aIa2Xs/wheels/12/3d/65/d8f38968b38c7fb6b5968c9280e2f034d44e6460783efb7777
+#10 20.32   Building wheel for PyYAML (setup.py): started
+#10 20.52   Building wheel for PyYAML (setup.py): finished with status 'done'
+#10 20.52   Created wheel for PyYAML: filename=PyYAML-3.12-cp27-cp27mu-linux_x86_64.whl size=43780 sha256=4d98190747dcf59147f826efcb5503e636327597b480bd85dea4dedc72b3b746
+#10 20.52   Stored in directory: /tmp/pip-ephem-wheel-cache-aIa2Xs/wheels/b2/35/55/b4e9912486ca285daabe3f425eb30b115b96831fcfa2aeca7a
+#10 20.52   Building wheel for tornado (setup.py): started
+#10 20.83   Building wheel for tornado (setup.py): finished with status 'done'
+#10 20.83   Created wheel for tornado: filename=tornado-4.5.1-cp27-cp27mu-linux_x86_64.whl size=420058 sha256=9d07e94c26c4a8d6cc6218bfa21c9a5d193a3f5df453e559f32584c95b5b8860
+#10 20.83   Stored in directory: /tmp/pip-ephem-wheel-cache-aIa2Xs/wheels/06/a5/d1/b3ca7ae5cd0005f2d298e0b7d2a3879bf5fe711f7ce408c5dc
+#10 20.84 Successfully built SQLAlchemy itsdangerous MarkupSafe python-docx PyYAML tornado
+#10 20.91 Installing collected packages: Werkzeug, click, itsdangerous, MarkupSafe, Jinja2, Flask, SQLAlchemy, Flask-SQLAlchemy, PyJWT, ipaddress, six, python-dateutil, Faker, lxml, python-docx, PyYAML, singledispatch, certifi, backports-abc, tornado
+#10 23.17 Successfully installed Faker-0.7.17 Flask-0.12.2 Flask-SQLAlchemy-2.2 Jinja2-2.9.6 MarkupSafe-1.0 PyJWT-1.5.2 PyYAML-3.12 SQLAlchemy-1.1.11 Werkzeug-0.14.1 backports-abc-0.5 certifi-2021.10.8 click-6.7 ipaddress-1.0.23 itsdangerous-0.24 lxml-4.2.1 python-dateutil-2.6.0 python-docx-0.8.5 singledispatch-3.7.0 six-1.10.0 tornado-4.5.1
+#10 DONE 23.8s
+
+#9 [vuln 4/4] RUN pip install --no-cache-dir -U "pip<21" "setuptools<45" &&     pip install --no-cache-dir -r /apps/requirements-run.txt
+#9 DONE 23.9s
+
+#11 [fixed] exporting to image
+#11 exporting layers
+#11 exporting layers 3.2s done
+#11 exporting manifest sha256:12027e44e1b8c034f4802c20557effd48f47d246621b60eae7c498bbbc9affbd 0.0s done
+#11 exporting config sha256:d4b279b7303e44170dee4b1094d0ad3e6e45cc78006eead13b0742814c87de60 0.0s done
+#11 exporting attestation manifest sha256:12629adf80459ced08e7aa1c71fd635f37f11b6b5024019d19761483c926e72d
+#11 exporting attestation manifest sha256:12629adf80459ced08e7aa1c71fd635f37f11b6b5024019d19761483c926e72d 0.1s done
+#11 exporting manifest list sha256:6593ebe6f2da1659987ee1ecdc1af4568e0810a2bf9bf9caeff44cb9d4dd7005
+#11 exporting manifest list sha256:6593ebe6f2da1659987ee1ecdc1af4568e0810a2bf9bf9caeff44cb9d4dd7005 0.1s done
+#11 naming to docker.io/library/we45-rgr-fixed:latest 0.0s done
+#11 unpacking to docker.io/library/we45-rgr-fixed:latest
+#11 unpacking to docker.io/library/we45-rgr-fixed:latest 0.8s done
+#11 DONE 4.4s
+
+#12 [vuln] exporting to image
+#12 exporting layers 3.3s done
+#12 exporting manifest sha256:87587110923f0e8a3660edddeff3d34ff175a957ab5c9839e0930579ebe0341e 0.0s done
+#12 exporting config sha256:a3488d4503ef158ff8a8978157b56e18d93e3beaf225c55b11094e8224c240ba 0.0s done
+#12 exporting attestation manifest sha256:3a5026eeafe13abec7e956dffe4ef04c13426ae70226db30e47c59f98544012a 0.1s done
+#12 exporting manifest list sha256:8aba3fe6595d3d7dd243a7bac1cf991d88c8c38cb64cd3cd8a0d518ffcc053d9 0.0s done
+#12 naming to docker.io/library/we45-rgr-vuln:latest done
+#12 unpacking to docker.io/library/we45-rgr-vuln:latest 0.8s done
+#12 DONE 4.4s
+
+#13 [fixed] resolving provenance for metadata file
+#13 DONE 0.0s
+
+#14 [vuln] resolving provenance for metadata file
+#14 DONE 0.0s
+ Image we45-rgr-fixed Built 
+ Image we45-rgr-vuln Built 
+BUILD_EXIT=0 
+==== UP (docker compose up -d) ==== 
+ Container we45-rgr-fixed-1 Recreate 
+ Container we45-rgr-vuln-1 Recreate 
+ Container we45-rgr-fixed-1 Recreated 
+ Container we45-rgr-vuln-1 Recreated 
+ Container we45-rgr-fixed-1 Starting 
+ Container we45-rgr-vuln-1 Starting 
+ Container we45-rgr-vuln-1 Started 
+ Container we45-rgr-fixed-1 Started 
+UP_EXIT=0 
+Waiting 20s for containers... 
+==== HEALTH ==== 
+vuln  :5050 -> HTTP 200
+fixed :5051 -> HTTP 200
+==== docker ps ==== 
+NAME               IMAGE            COMMAND                  SERVICE   CREATED          STATUS          PORTS
+we45-rgr-fixed-1   we45-rgr-fixed   "sh -c 'cp /apps/$AP…"   fixed     24 seconds ago   Up 21 seconds   127.0.0.1:5051->5050/tcp
+we45-rgr-vuln-1    we45-rgr-vuln    "sh -c 'cp /apps/$AP…"   vuln      24 seconds ago   Up 21 seconds   127.0.0.1:5050->5050/tcp
+==== DONE ==== 

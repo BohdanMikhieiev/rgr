@@ -1,0 +1,80 @@
+===== DO (vulnerable :5050) ===== 
+[IDOR + forgery] forged 'secret' token reads other customers incl. card numbers: 
+--- POST /fetch/customer id=1 --- 
+{
+  "cc_num": "3096162628413673", 
+  "email": "jklein@yahoo.com", 
+  "firstname": "Samuel", 
+  "id": 1, 
+  "lastname": "Vazquez", 
+  "username": "sharon87"
+}
+ 
+--- POST /fetch/customer id=2 --- 
+{
+  "cc_num": "180006977923522", 
+  "email": "youngjasmine@hotmail.com", 
+  "firstname": "Rachel", 
+  "id": 2, 
+  "lastname": "Stout", 
+  "username": "annecosta"
+}
+ 
+--- POST /fetch/customer id=3 --- 
+{
+  "cc_num": "4125018483744", 
+  "email": "janetcobb@yahoo.com", 
+  "firstname": "Brandi", 
+  "id": 3, 
+  "lastname": "Rodriguez", 
+  "username": "todd54"
+}
+ 
+--- POST /fetch/customer id=4 --- 
+{
+  "cc_num": "6011756381348508", 
+  "email": "hansenjared@gmail.com", 
+  "firstname": "Barbara", 
+  "id": 4, 
+  "lastname": "Mcneil", 
+  "username": "stephanie36"
+}
+ 
+[broken signature] wrong-key token accepted on /get/2: 
+{
+  "cc_num": "180006977923522", 
+  "email": "youngjasmine@hotmail.com", 
+  "firstname": "Rachel", 
+  "id": 2, 
+  "lastname": "Stout", 
+  "username": "annecosta"
+}
+
+ 
+===== PISLYA (fixed :5051) ===== 
+[forgery rejected] forged 'secret' -> /fetch id=2 (expect Forbidden/Invalid): 
+{
+  "Error": "Invalid Token"
+}
+ 
+[signature verified] wrong-key -> /get/2 (expect Invalid Token): 
+{
+  "Error": "Invalid Token"
+}
+ 
+[IDOR blocked] customer sub=2 token -> other id=3 (expect Forbidden): 
+{
+  "Error": "Forbidden"
+}
+ 
+[own record, masked card] customer sub=2 -> own id=2 (expect 200, cc masked): 
+{
+  "cc_num": "************9221", 
+  "email": "angela81@hotmail.com", 
+  "firstname": "Ronnie", 
+  "id": 2, 
+  "lastname": "Murphy", 
+  "username": "andreatanner"
+}
+ 
+===== DONE ===== 

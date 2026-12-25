@@ -1,0 +1,16 @@
+rules:
+  - id: mikheiev-jwt-verify-disabled
+    languages: [python]
+    severity: ERROR
+    message: >-
+      JWT декодується без перевірки підпису (verify=False / verify_signature=False) —
+      обхід автентифікації та контролю доступу (CWE-347). Завжди перевіряйте підпис,
+      видавця і строк, фіксуйте алгоритм HS256.
+    metadata:
+      cwe: "CWE-347"
+      owasp: "A07:2021"
+      author: "Міхєєв Б.В., ІП-32, варіант 17"
+    patterns:
+      - pattern-either:
+          - pattern: jwt.decode(..., verify=False)
+          - pattern: jwt.decode(..., verify_signature=False)

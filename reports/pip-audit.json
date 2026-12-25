@@ -1,0 +1,248 @@
+[
+  {
+    "name": "certifi",
+    "version": "2017.4.17",
+    "vulns": [
+      "GHSA-xqr8-7jwr-rhp7",
+      "PYSEC-2023-135",
+      "PYSEC-2024-230"
+    ]
+  },
+  {
+    "name": "Flask",
+    "version": "0.12.2",
+    "vulns": [
+      "GHSA-562c-5r94-xh97",
+      "GHSA-5wv5-4vpf-pj6m",
+      "GHSA-68rp-wp8r-4726",
+      "GHSA-m2qf-hxjv-5gpq",
+      "PYSEC-2018-66",
+      "PYSEC-2019-179",
+      "PYSEC-2023-62",
+      "PYSEC-2026-2151"
+    ]
+  },
+  {
+    "name": "gevent",
+    "version": "1.2.2",
+    "vulns": [
+      "GHSA-x7m3-jprg-wc5g",
+      "PYSEC-2023-177"
+    ]
+  },
+  {
+    "name": "idna",
+    "version": "2.5",
+    "vulns": [
+      "GHSA-65pc-fj4g-8rjx",
+      "GHSA-jjg7-2v4v-x38h",
+      "PYSEC-2024-60",
+      "PYSEC-2026-215"
+    ]
+  },
+  {
+    "name": "Jinja2",
+    "version": "2.9.6",
+    "vulns": [
+      "GHSA-462w-v97r-4m45",
+      "GHSA-cpwx-vrp4-4pq7",
+      "GHSA-g3rq-g295-4j3m",
+      "GHSA-h5c8-rqwp-cp95",
+      "GHSA-h75v-3vvj-5mfj",
+      "GHSA-q2x7-8rv6-6q7h",
+      "PYSEC-2019-217",
+      "PYSEC-2021-66",
+      "PYSEC-2026-1471",
+      "PYSEC-2026-1473",
+      "PYSEC-2026-1474",
+      "PYSEC-2026-1475"
+    ]
+  },
+  {
+    "name": "lxml",
+    "version": "4.2.1",
+    "vulns": [
+      "GHSA-55x5-fj6c-h6m8",
+      "GHSA-jq4v-f5q6-mjqq",
+      "GHSA-pgww-xf46-h92r",
+      "GHSA-vfmq-68hx-4jfw",
+      "GHSA-wrxv-2j5q-m38w",
+      "GHSA-xp26-p53h-6h2p",
+      "PYSEC-2018-12",
+      "PYSEC-2020-62",
+      "PYSEC-2021-19",
+      "PYSEC-2021-852",
+      "PYSEC-2022-230",
+      "PYSEC-2026-87"
+    ]
+  },
+  {
+    "name": "PyJWT",
+    "version": "1.5.2",
+    "vulns": [
+      "GHSA-2gx3-rcp4-g85q",
+      "GHSA-752w-5fwx-jx9f",
+      "GHSA-9v7f-9g4p-ffgj",
+      "GHSA-ffc3-869f-jxw9",
+      "GHSA-ffqj-6fqr-9h24",
+      "GHSA-hxm8-2xgr-2p9m",
+      "GHSA-jwrc-g2q2-pq5p",
+      "GHSA-pxh4-856f-4h89",
+      "GHSA-xgmm-8j9v-c9wx",
+      "PYSEC-2022-202",
+      "PYSEC-2025-183",
+      "PYSEC-2026-120",
+      "PYSEC-2026-175",
+      "PYSEC-2026-177",
+      "PYSEC-2026-179",
+      "PYSEC-2026-4140",
+      "PYSEC-2026-4144",
+      "PYSEC-2026-4145",
+      "PYSEC-2026-4147",
+      "PYSEC-2026-4148"
+    ]
+  },
+  {
+    "name": "python-docx",
+    "version": "0.8.5",
+    "vulns": [
+      "GHSA-34wj-p5jm-2p96",
+      "PYSEC-2016-21"
+    ]
+  },
+  {
+    "name": "PyYAML",
+    "version": "3.12",
+    "vulns": [
+      "GHSA-8q59-q68h-6hv4",
+      "GHSA-rprw-h62v-c2w7",
+      "PYSEC-2018-49",
+      "PYSEC-2021-142"
+    ]
+  },
+  {
+    "name": "requests",
+    "version": "2.18.1",
+    "vulns": [
+      "GHSA-9hjg-9r4m-mvj7",
+      "GHSA-9wx4-h78v-vm56",
+      "GHSA-gc5v-m9x4-r6x2",
+      "GHSA-j8r2-6x86-q33q",
+      "GHSA-x84v-xcm2-53pg",
+      "PYSEC-2018-28",
+      "PYSEC-2023-74",
+      "PYSEC-2026-1872",
+      "PYSEC-2026-1873",
+      "PYSEC-2026-2275"
+    ]
+  },
+  {
+    "name": "SQLAlchemy",
+    "version": "1.1.11",
+    "vulns": [
+      "GHSA-38fc-9xqv-7f7q",
+      "GHSA-887w-45rq-vxgf",
+      "PYSEC-2019-123",
+      "PYSEC-2019-124"
+    ]
+  },
+  {
+    "name": "tornado",
+    "version": "4.5.1",
+    "vulns": [
+      "GHSA-3hv7-mjh2-fv65",
+      "GHSA-3x9g-8vmp-wqvf",
+      "GHSA-5cjw-f85j-cv6r",
+      "GHSA-753j-mpmx-qq6g",
+      "GHSA-78cv-mqj4-43f7",
+      "GHSA-7cx3-6m66-7c5m",
+      "GHSA-8423-8fgw-73vq",
+      "GHSA-8w49-h785-mj3c",
+      "GHSA-c2m8-h5v5-343r",
+      "GHSA-c98p-7wgm-6p64",
+      "GHSA-chx6-46f5-w4vp",
+      "GHSA-cx3h-4qpv-8hc9",
+      "GHSA-fqwm-6jpj-5wxc",
+      "GHSA-hj3f-6gcp-jg8j",
+      "GHSA-jhmp-mqwm-3gq8",
+      "GHSA-mgf9-4vpg-hj56",
+      "GHSA-mpf4-983q-p7j4",
+      "GHSA-pcg2-g6cj-q92c",
+      "GHSA-pr2v-jx2c-wg9f",
+      "GHSA-pw6j-qg29-8w7f",
+      "GHSA-pw9p-v7r6-gx4p",
+      "GHSA-qjxf-f2mg-c6mc",
+      "GHSA-qppv-j76h-2rpx",
+      "GHSA-r4j5-9xpp-3985",
+      "GHSA-w235-7p84-xx57",
+      "PYSEC-2023-75",
+      "PYSEC-2025-265",
+      "PYSEC-2025-266",
+      "PYSEC-2025-267",
+      "PYSEC-2026-140",
+      "PYSEC-2026-1974",
+      "PYSEC-2026-1975",
+      "PYSEC-2026-2287",
+      "PYSEC-2026-3387",
+      "PYSEC-2026-3388",
+      "PYSEC-2026-3389",
+      "PYSEC-2026-3928"
+    ]
+  },
+  {
+    "name": "urllib3",
+    "version": "1.21.1",
+    "vulns": [
+      "GHSA-2xpw-w6gg-jr37",
+      "GHSA-34jh-p97f-mpxf",
+      "GHSA-g4mx-q9vg-27p4",
+      "GHSA-gwvm-45gx-3cf8",
+      "GHSA-mh33-7rrq-662w",
+      "GHSA-pq67-6m6q-mj2v",
+      "GHSA-r64q-w8jr-g9qp",
+      "GHSA-v845-jxx5-vc9f",
+      "GHSA-vxq7-64xx-v4gw",
+      "GHSA-wqvq-5m8c-6g24",
+      "GHSA-www2-v7xj-xrc6",
+      "PYSEC-2018-32",
+      "PYSEC-2019-132",
+      "PYSEC-2019-133",
+      "PYSEC-2020-148",
+      "PYSEC-2023-192",
+      "PYSEC-2023-207",
+      "PYSEC-2023-212",
+      "PYSEC-2026-1994",
+      "PYSEC-2026-1995",
+      "PYSEC-2026-1999",
+      "PYSEC-2026-4177"
+    ]
+  },
+  {
+    "name": "Werkzeug",
+    "version": "0.14.1",
+    "vulns": [
+      "GHSA-29vq-49wr-vm6x",
+      "GHSA-2g68-c3qc-8985",
+      "GHSA-87hc-h4r5-73f7",
+      "GHSA-f9vj-2wh5-fj8j",
+      "GHSA-g6x2-hccm-hh4m",
+      "GHSA-gq9m-qvpx-68hc",
+      "GHSA-hgf8-39gv-g3f2",
+      "GHSA-j544-7q9p-6xp8",
+      "GHSA-px8h-6qxv-m22q",
+      "GHSA-xg9f-g7g7-2323",
+      "PYSEC-2019-140",
+      "PYSEC-2022-203",
+      "PYSEC-2023-221",
+      "PYSEC-2023-57",
+      "PYSEC-2023-58",
+      "PYSEC-2026-1065",
+      "PYSEC-2026-2043",
+      "PYSEC-2026-2044",
+      "PYSEC-2026-2045",
+      "PYSEC-2026-2046",
+      "PYSEC-2026-2320",
+      "PYSEC-2026-4312"
+    ]
+  }
+]

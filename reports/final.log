@@ -1,0 +1,65 @@
+=== 1. Build and start containers ===
+$ docker compose build
+uln 2/4] WORKDIR /apps
+#7 CACHED
+
+#8 [vuln 3/4] COPY app/ /apps/
+#8 CACHED
+
+#9 [fixed 4/4] RUN pip install --no-cache-dir -U "pip<21" "setuptools<45" &&     pip install --no-cache-dir -r /apps/requirements-run.txt
+#9 CACHED
+
+#10 [vuln 4/4] RUN pip install --no-cache-dir -U "pip<21" "setuptools<45" &&     pip install --no-cache-dir -r /apps/requirements-run.txt
+#10 CACHED
+
+#11 [fixed] exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:b2231f083f6629e0269adb8fc492be3bd079364f3d83bbe8c93b3b1072ffe484 done
+#11 exporting config sha256:2239acfa22fcb6b45bf9fcf7d249b26c7fec2ec40d29561f7d5642bbb577ddaf done
+#11 exporting attestation manifest sha256:2f265f5fae91ba518cb0260e29b26226d6af726fb7a60ca6bc6b71bca53850a4
+#11 exporting attestation manifest sha256:2f265f5fae91ba518cb0260e29b26226d6af726fb7a60ca6bc6b71bca53850a4 0.1s done
+#11 exporting manifest list sha256:a446638cca51647101626f09cb0910aaed5a6e7f44ccdb0e66b3d791bd18b731
+#11 ...
+
+#12 [vuln] exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:d61e2c885b02ee1df6c00b60b1f228704965a84ddd57984c0df4248c5ba052f2 done
+#12 exporting config sha256:69a3a4885051a106be200704519a6363e85193b98482fa752bc7e935f800c698 done
+#12 exporting attestation manifest sha256:a5fe2e2a5d3898ed291bdc8cd78e483363598de09e9a461efa94adaace0c4f35 0.1s done
+#12 exporting manifest list sha256:aa615dc033297fdefe0d2be3211d65f4eb67eadffdced823ad6d4dd6017b9a72 0.0s done
+#12 naming to docker.io/library/we45-rgr-vuln:latest 0.0s done
+#12 unpacking to docker.io/library/we45-rgr-vuln:latest 0.0s done
+#12 DONE 0.3s
+
+#11 [fixed] exporting to image
+#11 exporting manifest list sha256:a446638cca51647101626f09cb0910aaed5a6e7f44ccdb0e66b3d791bd18b731 0.0s done
+#11 naming to docker.io/library/we45-rgr-fixed:latest done
+#11 unpacking to docker.io/library/we45-rgr-fixed:latest 0.0s done
+#11 DONE 0.3s
+
+#13 [vuln] resolving provenance for metadata file
+#13 DONE 0.0s
+
+#14 [fixed] resolving provenance for metadata file
+#14 DONE 0.0s
+
+$ docker compose up -d
+vulnerable :5050 up: True
+fixed      :5051 up: True
+=== 2. Install Python tools ===
+$ C:\Users\mikhi\AppData\Local\Programs\Python\Python310\python.exe -m pip install -q requests pyjwt pip-audit cyclonedx-bom
+=== 3. Regression tests (red on vulnerable, green on fixed) ===
+  vuln   -> 1 passed, 4 failed
+  fixed  -> 5 passed, 0 failed
+=== 4. Software composition analysis + SBOM (real dependencies, via OSV) ===
+  vulnerable packages: 14 of 28 scanned
+    tornado 4.5.1 -> 37 CVE/PYSEC
+    urllib3 1.21.1 -> 22 CVE/PYSEC
+    Werkzeug 0.14.1 -> 22 CVE/PYSEC
+    PyJWT 1.5.2 -> 20 CVE/PYSEC
+    Jinja2 2.9.6 -> 12 CVE/PYSEC
+    lxml 4.2.1 -> 12 CVE/PYSEC
+=== 5. Secret scanning (gitleaks on the application) ===
+$ C:\Users\mikhi\Downloads\we45-rgr\gitleaks.exe detect --source app --no-git --config .gitleaks.toml --report-format json --report-path reports/gitleaks.json --exit-code 0
+  gitleaks findings: 2
+=== DONE. Reports are in the reports\ folder ===

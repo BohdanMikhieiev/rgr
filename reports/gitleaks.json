@@ -1,0 +1,42 @@
+[
+ {
+  "Description": "Hardcoded Flask/JWT signing secret",
+  "StartLine": 28,
+  "EndLine": 28,
+  "StartColumn": 6,
+  "EndColumn": 51,
+  "Match": "secret_key = 'F12Zr47j\\3yX R~X@H!jmM]Lwf/,?KT'",
+  "Secret": "secret_key",
+  "File": "app\\app.py",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 2.8464394,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [],
+  "RuleID": "flask-jwt-hardcoded-secret",
+  "Fingerprint": "app\\app.py:flask-jwt-hardcoded-secret:28"
+ },
+ {
+  "Description": "Hardcoded Flask/JWT signing secret",
+  "StartLine": 27,
+  "EndLine": 27,
+  "StartColumn": 6,
+  "EndColumn": 51,
+  "Match": "secret_key = 'F12Zr47j\\3yX R~X@H!jmM]Lwf/,?KT'",
+  "Secret": "secret_key",
+  "File": "app\\app_fixed.py",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 2.8464394,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [],
+  "RuleID": "flask-jwt-hardcoded-secret",
+  "Fingerprint": "app\\app_fixed.py:flask-jwt-hardcoded-secret:27"
+ }
+]

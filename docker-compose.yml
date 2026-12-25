@@ -1,0 +1,11 @@
+services:
+  vuln:
+    build: { context: ., args: { APP_FILE: app.py } }
+    environment: { APP_PORT: "5050" }
+    ports: ["127.0.0.1:5050:5050"]
+  fixed:
+    build: { context: ., args: { APP_FILE: app_fixed.py } }
+    environment:
+      APP_PORT: "5050"
+      SECRET_KEY_HMAC: "S3cur3-str0ng-secret-for-rgr-variant17-change-me"
+    ports: ["127.0.0.1:5051:5050"]
